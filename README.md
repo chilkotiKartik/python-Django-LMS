@@ -1,4 +1,15 @@
-# Django LMS (Learning Management System)
+<div align="center">
+
+<img src="./assets/hero.svg" width="100%" alt="Django LMS"/>
+
+<a href="https://github.com/chilkotikartik/python-Django-LMS"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=Django%20LMS%20%E2%80%94%20Python%3BFull-stack%20Learning%20Management%20System%20built%20with%20Django%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="Django LMS animated summary"/></a>
+
+<img src="https://img.shields.io/badge/Python-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Python"/>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-brightgreen)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-4.2%2B-brightgreen)](https://www.djangoproject.com/)
@@ -8,7 +19,7 @@
 
 Welcome to the Django LMS project! This project aims to provide a comprehensive learning management system with features like user profiles, messaging, notifications, job listings, groups, followers, events, courses, connections, companies, and certifications.
 
-## Project Under Development....🥶🥱😴
+## Project Under Development....
 <img src="https://github.com/AbdullahBakir97/AbdullahBakir97/blob/main/assets/tech.gif" alt="Tech" width="100"> 
 
 **Note**: This project is currently under development. Stay tuned for upcoming features and enhancements.
@@ -25,45 +36,45 @@ Django LMS is a sophisticated learning management system crafted using Django, a
 
 
 ### User Profiles
-- **👤 Detailed Profiles**: Users can create comprehensive profiles showcasing their skills, experiences, and endorsements.
-- **✏️ Customizable**: Personalize your profile to highlight your unique strengths and achievements.
-- **🤝 Networking**: Connect with other users and expand your professional network effortlessly.
+- ** Detailed Profiles**: Users can create comprehensive profiles showcasing their skills, experiences, and endorsements.
+- ** Customizable**: Personalize your profile to highlight your unique strengths and achievements.
+- ** Networking**: Connect with other users and expand your professional network effortlessly.
 
 ### Messaging and Notifications
-- **💬 Real-time Communication**: Seamlessly communicate with other users through our messaging system.
-- **🔔 Instant Notifications**: Stay informed about important updates, messages, and activities with our robust notification system.
+- ** Real-time Communication**: Seamlessly communicate with other users through our messaging system.
+- ** Instant Notifications**: Stay informed about important updates, messages, and activities with our robust notification system.
 
 ### Job Listings and Applications
-- **💼 Career Opportunities**: Explore a wide range of job listings tailored to your skills and preferences.
-- **📝 Efficient Applications**: Apply for jobs directly through our platform and track your application status effortlessly.
+- ** Career Opportunities**: Explore a wide range of job listings tailored to your skills and preferences.
+- ** Efficient Applications**: Apply for jobs directly through our platform and track your application status effortlessly.
 
 ### Group Management
-- **👥 Create and Join Groups**: Form communities based on shared interests, goals, or affiliations.
-- **🤝 Collaboration**: Collaborate with group members on projects, discussions, and events.
+- ** Create and Join Groups**: Form communities based on shared interests, goals, or affiliations.
+- ** Collaboration**: Collaborate with group members on projects, discussions, and events.
 
 ### Follower System
-- **📈 Build Your Network**: Grow your network by following other users and staying updated on their activities.
-- **💬 Engagement**: Interact with followers through posts, comments, and shared content.
+- ** Build Your Network**: Grow your network by following other users and staying updated on their activities.
+- ** Engagement**: Interact with followers through posts, comments, and shared content.
 
 ### Events Management
-- **📅 Organize Events**: Plan and manage events such as workshops, webinars, and conferences seamlessly.
-- **📊 Attendance Tracking**: Keep track of event attendance and engagement effortlessly.
+- ** Organize Events**: Plan and manage events such as workshops, webinars, and conferences seamlessly.
+- ** Attendance Tracking**: Keep track of event attendance and engagement effortlessly.
 
 ### Course Management
-- **🎓 Wide Range of Courses**: Enroll in a diverse selection of courses spanning various topics and disciplines.
-- **📈 Track Progress**: Monitor your course progress and achievements as you work towards completion.
+- ** Wide Range of Courses**: Enroll in a diverse selection of courses spanning various topics and disciplines.
+- ** Track Progress**: Monitor your course progress and achievements as you work towards completion.
 
 ### Connection Requests and Recommendations
-- **🤝 Expand Your Network**: Send connection requests to other users and expand your professional circle.
-- **👍 Recommendations**: Receive and provide recommendations to enhance your professional credibility.
+- ** Expand Your Network**: Send connection requests to other users and expand your professional circle.
+- ** Recommendations**: Receive and provide recommendations to enhance your professional credibility.
 
 ### Company Profiles and Updates
-- **🏢 Company Profiles**: Explore detailed profiles of companies, including information about their culture, mission, and career opportunities.
-- **📰 Stay Updated**: Receive updates and announcements from companies you follow, keeping you informed about new developments and job openings.
+- ** Company Profiles**: Explore detailed profiles of companies, including information about their culture, mission, and career opportunities.
+- ** Stay Updated**: Receive updates and announcements from companies you follow, keeping you informed about new developments and job openings.
 
 ### Certification Management
-- **📜 Manage Certifications**: Keep track of your certifications, including issue dates, expiration dates, and related courses or jobs.
-- **🔍 Credential Verification**: Verify the authenticity of certifications and share them with potential employers or collaborators.
+- ** Manage Certifications**: Keep track of your certifications, including issue dates, expiration dates, and related courses or jobs.
+- ** Credential Verification**: Verify the authenticity of certifications and share them with potential employers or collaborators.
 
 
 ## Setup Instructions
@@ -113,10 +124,16 @@ To set up this project locally, follow these steps:
     Open your web browser and go to [http://localhost:8000](http://localhost:8000)
 
 
-
-
 # Contributing
 Contributions are welcome! Please read our [contributing guidelines](CONTRIBUTING.md) for more information.
 
 # License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=DJANGO%20LMS%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
